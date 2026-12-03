@@ -3,7 +3,7 @@
   "name": "com.luminous-algo/luminous-mcp-optical-engineering-raytracing",
   "title": "Luminous MCP - Optical Engineering & Ray Tracing",
   "description": "Optical engineering for AI agents: generic GPU ray tracing, freeform surface design, CAD export",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "websiteUrl": "https://luminous-algo.com/mcp/",
   "repository": {
     "url": "https://github.com/luminous-algorithms/optical-engineering-raytracing-mcp",
