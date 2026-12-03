@@ -49,7 +49,7 @@ Then run `/mcp` in Claude Code to sign in.
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/luminous-algorithms/mcp_connector
+gemini extensions install https://github.com/luminous-algorithms/optical-engineering-raytracing-mcp
 ```
 
 Then run `/mcp auth luminous-algorithms` in Gemini CLI to sign in. The extension also installs the optical-simulation skill.

@@ -6,12 +6,12 @@
   "version": "0.3.4",
   "websiteUrl": "https://luminous-algo.com/mcp/",
   "repository": {
-    "url": "https://github.com/luminous-algorithms/mcp_connector",
+    "url": "https://github.com/luminous-algorithms/optical-engineering-raytracing-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/luminous-algorithms/mcp_connector/main/assets/icon.png",
+      "src": "https://raw.githubusercontent.com/luminous-algorithms/optical-engineering-raytracing-mcp/main/assets/icon.png",
       "mimeType": "image/png",
       "sizes": ["512x512"]
     }
