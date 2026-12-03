@@ -1,10 +1,22 @@
-# Luminous Algorithms MCP Connector
+# Luminous MCP – AI-Powered Optical Engineering and Ray Tracing
 
-Design, simulate, visualize, and analyze optical systems with physics-based ray tracing, straight from your AI assistant.
+Design, simulate and optimize optical systems using natural language and GPU-accelerated ray tracing.
 
-The connector links an MCP-capable client (Claude, ChatGPT/Codex, Cursor, VS Code and others) to the hosted **Luminous Algorithms** MCP server. You describe an optical system in plain language. The assistant builds the scene, runs the ray trace on Luminous Algorithms' GPUs, and shows you detector maps, camera images and performance analyses.
+Luminous MCP is a Model Context Protocol (MCP) server for optical engineering, optical design, illumination simulation and automated optical optimization.
 
-> Requires a Luminous Algorithms account. A free trial is available at [luminous-algo.com/mcp](https://luminous-algo.com/mcp/).
+It connects AI assistants such as Claude, ChatGPT, Gemini and Cursor to a physics-based optical simulation backend. AI agents can autonomously create optical systems, perform ray tracing, analyze simulation results and optimize optical performance.
+
+> Website and free trial: [Luminous MCP – AI Optical Engineering](https://luminous-algo.com/mcp/).
+
+## Applications include:
+
+- AI-powered optical design and engineering
+- Non-sequential ray tracing
+- Lens and freeform optics design
+- LED and illumination system optimization
+- Optical efficiency and light distribution analysis
+- Automated parameter sweeps and design optimization
+- Agentic engineering workflows
 
 ## What you can do
 
@@ -37,7 +49,7 @@ Then run `/mcp` in Claude Code to sign in.
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/<owner>/<repo>
+gemini extensions install https://github.com/luminous-algorithms/mcp_connector
 ```
 
 Then run `/mcp auth luminous-algorithms` in Gemini CLI to sign in. The extension also installs the optical-simulation skill.
